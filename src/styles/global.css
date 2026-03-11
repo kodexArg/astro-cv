@@ -1,0 +1,46 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap");
+
+/* Font Awesome 6.4.2 */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css");
+
+@import "tailwindcss";
+
+/* Flowbite plugin for Tailwind CSS 4 */
+@plugin "flowbite/plugin";
+
+/* === Custom Theme === */
+@theme {
+  /* Palette: mate (green-gray) */
+  --color-mate-50: #f0f2f0;
+  --color-mate-100: #d4d8d3;
+  --color-mate-200: #b7bfb6;
+  --color-mate-300: #9ba699;
+  --color-mate-400: #7f8d7c;
+  --color-mate-500: #657363;
+  --color-mate-600: #4e5a4d;
+  --color-mate-700: #383f37;
+  --color-mate-800: #232621;
+  --color-mate-900: #161a15;
+
+  /* Palette: pullover (earth/brown) */
+  --color-pullover-50: #f0eeed;
+  --color-pullover-100: #d4cfcc;
+  --color-pullover-200: #b8b0ab;
+  --color-pullover-300: #9c918a;
+  --color-pullover-400: #807269;
+  --color-pullover-500: #66594f;
+  --color-pullover-600: #4f453c;
+  --color-pullover-700: #38312b;
+  --color-pullover-800: #221e1a;
+  --color-pullover-900: #15120f;
+
+  /* Fonts */
+  --font-lato: "Lato", sans-serif;
+  --font-oswald: "Oswald", sans-serif;
+  --font-source: "Source Sans Pro", sans-serif;
+
+  /* Fibonacci widths */
+  --width-fib-5: 38.4615%;
+  --width-fib-8: 61.5385%;
+}
